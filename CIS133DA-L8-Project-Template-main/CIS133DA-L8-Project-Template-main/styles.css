@@ -1,0 +1,44 @@
+/*
+Author: Joh2316432
+Course: CIS133DA
+Lesson 8
+*/
+nav a.active {
+ background-color: #555;
+ color: white;
+} 
+nav li.right {
+  float: right;
+  background-color: #d4a017; 
+}
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+#wrapper {
+  background-color: #eee;
+  margin-top: 50px;
+}
+main {
+  width: 900px;
+  margin: 0 auto;
+  box-sizing: border-box;
+}
+main aside {
+  background-color: #999;
+  width: 30%;
+  box-sizing: border-box;
+  padding: 10px;
+  margin: 10px;
+  float: right;
+}
+main aside img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  opacity: 0.6;
+}
+main aside img:hover {
+  opacity: 1;
+}
